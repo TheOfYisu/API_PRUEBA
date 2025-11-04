@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Encuesta de Satisfacción - Institución Universitaria de Barranquilla
+    </title>
+    <style>
+      body {
+        font-family: Tahoma, Arial, sans-serif;
+        color: #333;
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 30px auto;
+        background: #ffffff;
+        border-radius: 6px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.08);
+        padding: 20px 30px;
+      }
+
+      h2 {
+        color: #0055a5;
+        text-align: center;
+      }
+
+      p {
+        line-height: 1.6;
+      }
+
+      .dato {
+        background: #f1f5fb;
+        padding: 8px 12px;
+        border-radius: 4px;
+        margin-bottom: 10px;
+        border-left: 4px solid #0055a5;
+      }
+
+      .dato strong {
+        display: inline-block;
+        width: 220px;
+      }
+
+      .footer {
+        text-align: center;
+        font-size: 13px;
+        color: #777;
+        margin-top: 25px;
+        border-top: 1px solid #ddd;
+        padding-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2>📋 Encuesta de Satisfacción</h2>
+      <p>
+        Se ha recibido una nueva respuesta de la encuesta de satisfacción sobre
+        la atención prestada por la Institución Universitaria de Barranquilla.
+      </p>
+
+      <div class="dato"><strong>Proceso:</strong> {{proceso}}</div>
+      <div class="dato">
+        <strong>Nivel de satisfacción:</strong> {{satisfaccion}}
+      </div>
+      <div class="dato">
+        <strong>Tiempo de respuesta rápido:</strong> {{tiempo}}
+      </div>
+      <div class="dato"><strong>Motivo de interacción:</strong> {{motivo}}</div>
+
+      <p>
+        Gracias por tu participación. Esta información ayudará a mejorar la
+        calidad y la eficiencia de nuestros servicios.
+      </p>
+
+      <div class="footer">
+        © {{year}} Institución Universitaria de Barranquilla<br />
+        Sistema de Gestión de la Calidad
+      </div>
+    </div>
+  </body>
+</html>
